@@ -8,7 +8,10 @@
 * Logged out users are directed to a splash page.
 
 
-## 2. Posts
+## 2. Hosting on Render.com
+
+
+## 3. Posts
 * Logged in users can see all posts from friends and current user
 * Logged in users can create a post.
   * Logged in users can optionally include an image with their post.
@@ -16,29 +19,29 @@
 * Logged in user can delete a post if they are the post creator. 
 
 
-## 3. Likes
+## 4. Likes
 * Logged in user can view all likes on a post.
 * Logged in user can create a like on a post. 
 * Logged in user can delete a like if they are the like creator.
 
 
-## 4. Comments
+## 5. Comments
 * Logged in user can view all comments on a post.
 * Logged in user can create a comment on a post. 
 * Logged in user can update a comment if they are the comment creator. 
 * Logged in user can delete a comment if they are the comment creator.
 
-## 5. Friends 
+## 6. Friends 
 * Logged in user can view all friends of a user.
 * Logged in user can unfriend their friends.
 
-## 6. Bonus - Requests 
+## 7. Bonus - Requests 
 * Logged in user can view their pending friend requests.
 * Logged in user can accept or decline friend requests they've been sent.
 * Logged in user can send a friend request to another user they are not friends with.
 
 
-## 7. Bonus - Direct Messages
+## 8. Bonus - Direct Messages
 * Logged in user can read all messages in each direct message conversation. 
 * Logged in user can create a direct message conversation with a friend.
 * Logged in user can create a message in a direct message with a friend.
