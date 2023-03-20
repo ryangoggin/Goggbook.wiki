@@ -11,13 +11,16 @@
 ## 2. Posts
 * Logged in users can see all posts from friends and current user
 * Logged in users can create a post.
- 
+  * Logged in users can optionally include an image with their post.
+* Logged in user can update a post if they are the post creator. 
+* Logged in user can delete a post if they are the post creator. 
 
 
 ## 3. Likes
 * Logged in user can view all likes on a post.
 * Logged in user can create a like on a post. 
 * Logged in user can delete a like if they are the like creator.
+
 
 ## 4. Comments
 * Logged in user can view all comments on a post.
@@ -26,20 +29,18 @@
 * Logged in user can delete a comment if they are the comment creator.
 
 ## 5. Friends 
-* Logged in user can create a message within a channel/ direct message
-* Logged in user can delete their messages within a channel/ direct message
-* Logged in user can update their messages within a channel/ direct message 
-* Bonus: Logged in users can send a friend request to other users via searching the user in a search bar 
-* Bonus: Logged in user can read messages in their servers/ direct messages 
+* Logged in user can view all friends of a user.
+* Logged in user can unfriend their friends.
 
-## 6. Requests 
-* Logged in user can create a message within a channel/ direct message
-* Logged in user can delete their messages within a channel/ direct message
-* Logged in user can update their messages within a channel/ direct message 
-* Logged in user can read messages in their servers/ direct messages 
+## 6. Bonus - Requests 
+* Logged in user can view their pending friend requests.
+* Logged in user can accept or decline friend requests they've been sent.
+* Logged in user can send a friend request to another user they are not friends with.
 
-## 7. Direct Messages
-* Logged in user can create a message with a friend
-* Logged in user can delete their messages in a direct message
-* Logged in user can update their messages in a direct message 
-* Logged in user can read messages in their direct messages 
+
+## 7. Bonus - Direct Messages
+* Logged in user can read all messages in each direct message conversation. 
+* Logged in user can create a direct message conversation with a friend.
+* Logged in user can create a message in a direct message with a friend.
+* Logged in user can delete their messages in a direct message.
+* Logged in user can update their messages in a direct message. 
