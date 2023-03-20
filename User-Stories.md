@@ -1,1 +1,1 @@
-<User Stories Here>
+User Stories Here
