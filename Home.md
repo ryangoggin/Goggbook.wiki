@@ -3,7 +3,7 @@
 ## [User Stories](https://github.com/ryangoggin/Capstone/wiki/User-Stories)
 List of user stories for each feature.
 
-## [DB Schema](https://github.com/ryangoggin/Capstone/wiki/DB-Schema)
+## [DB Schema and Backend Routes](https://github.com/ryangoggin/Goggbook/wiki/DB-Schema-and-Backend-Routes)
 Schema of the PostgreSQL DB used in this project.
 
 ## [Features](https://github.com/ryangoggin/Capstone/wiki/Features)
