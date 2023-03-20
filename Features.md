@@ -3,7 +3,7 @@
 ## 1. User
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Users can't use most features without logging in.
+* Users can't use most features without logging in (like posting, commenting, and liking).
 * Logged in users are directed to their feed.
 * Logged out users are directed to a splash page.
 
