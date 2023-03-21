@@ -19,17 +19,18 @@
 * Logged in user can delete a post if they are the post creator. 
 
 
-## 4. Likes
-* Logged in user can view all likes on a post.
-* Logged in user can create a like on a post. 
-* Logged in user can delete a like if they are the like creator.
-
-
-## 5. Comments
+## 4. Comments
 * Logged in user can view all comments on a post.
 * Logged in user can create a comment on a post. 
 * Logged in user can update a comment if they are the comment creator. 
 * Logged in user can delete a comment if they are the comment creator.
+
+
+## 5. Likes
+* Logged in user can view all likes on a post.
+* Logged in user can create a like on a post. 
+* Logged in user can delete a like if they are the like creator.
+
 
 ## 6. Friends 
 * Logged in user can view all friends of a user.
