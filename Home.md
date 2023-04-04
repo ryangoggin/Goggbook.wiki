@@ -1,4 +1,4 @@
-# Welcome to the Goggbook!
+# Welcome to the Goggbook wiki!
 
 ## [User Stories](https://github.com/ryangoggin/Capstone/wiki/User-Stories)
 List of user stories for each feature.
